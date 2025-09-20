@@ -1,66 +1,63 @@
-# IA Beauty Girl Studio — Landing (Proyecto Final)
+# 🌸 IA Beauty Girl Studio
 
-**Tema:** Landing promocional / SPA para un producto ficticio enfocado en chicas.
+Landing page moderna diseñada con **Vite** y **TailwindCSS**, enfocada en un estilo minimalista y atractivo.
 
-## Tecnologías y versiones recomendadas (ligeras)
-- Vite: ^7.0.0 (dev server y bundler ligero)
-- Tailwind CSS: CDN (v4+, using the CDN script) — rápido para demos
-- ml5.js: 1.0.0 (IA client-side, que usa TensorFlow.js internamente pero ofrece una API más amigable)
-  - ml5 permite usar modelos preentrenados como `sentiment` sin configuración compleja.
+---
 
-> Nota: Se usaron CDNs para Tailwind y ml5 en `index.html` para mantener el proyecto ligero y fácil de ejecutar sin builds largos.
+## 🚀 Tecnologías utilizadas
 
-## Estructura
-```
-/ (root)
-  package.json
-  index.html
-  src/
-    main.js
-    router.js
-    styles.css
-  README.md
-```
+- [Vite](https://vitejs.dev/) → Bundler y servidor de desarrollo.
+- [TailwindCSS](https://tailwindcss.com/) → Framework CSS para estilos rápidos y responsivos.
+- **HTML5** → Estructura semántica de la página.
+- **JavaScript (ESM)** → Lógica principal (`src/main.js`).
 
-## Requisitos del curso cubiertos
-1. **Arquitectura y SPA**
-   - Implementado con Vite (script `dev`) y enrutado por hash (3+ rutas): Inicio, Catálogo, Studio IA, Contacto.
-2. **Diseño y Estilos**
-   - HTML5 semántico y Tailwind CSS (responsive).
-3. **Funcionalidad JS**
-   - Buscador en catálogo, modal, menú móvil, formulario de contacto.
-   - Fetch API puede integrarse fácilmente (ejemplos comentados).
-4. **Integración de IA Client-Side**
-   - Se integra `ml5.sentiment('movie_reviews')` para análisis de sentimiento en el navegador.
-5. **Buenas prácticas**
-   - Código modular (src/), comentado y simple.
+---
 
-## Cómo ejecutar (local)
-1. Instalar dependencias (sólo Vite como dev dependency):
-```bash
-npm install
-```
-2. Correr servidor de desarrollo:
-```bash
-npm run dev
-```
-3. Construir:
-```bash
-npm run build
-npm run preview
-```
+## 📂 Estructura del proyecto
 
-## Comandos para GitHub (subir al repo)
-```bash
-git init
-git add .
-git commit -m "Initial: IA Beauty Girl Studio landing"
-# crea un repo en GitHub (reemplaza <USER> y <REPO>)
-git remote add origin https://github.com/<USER>/<REPO>.git
-git branch -M main
-git push -u origin main
-```
+IAbeauty-girl/
+├── index.html # Página principal
+├── src/
+│ └── main.js # Punto de entrada JS
+├── package.json # Configuración del proyecto y scripts
+├── favicon.ico # Ícono de la página
+└── README.md # Documentación
 
-## Notas finales
-- El demo usa modelos en el navegador (ml5) para mantener privacidad y cumplir la parte de IA client-side.
-- Si prefieres instalar Tailwind por NPM y usar su pipeline con Vite, puedo proveer el `tailwind.config.cjs` y pasos de instalación.
+
+---
+
+## ⚡ Scripts disponibles
+
+En el directorio del proyecto puedes ejecutar:
+
+### `npm install`
+Instala todas las dependencias necesarias.
+
+### `npm run dev`
+Inicia el servidor de desarrollo con Vite.
+
+### `npm run build`
+Genera la build optimizada para producción.
+
+### `npm run preview`
+Sirve la build generada localmente para pruebas.
+
+---
+
+## 🌐 Vista previa
+
+La landing incluye:
+- Diseño responsivo con **TailwindCSS**.  
+- Paleta de colores suaves (rosados y grises).  
+- Preparada para desplegarse fácilmente en **Vercel**, **Netlify** o cualquier hosting estático.  
+
+---
+
+## 📸 Capturas (opcional)
+
+_Añade aquí screenshots o un GIF de la página en acción._
+
+---
+
+💅 Proyecto creado con amor para **IA Beauty Girl Studio** ✨
+
