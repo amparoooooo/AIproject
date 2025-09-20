@@ -267,7 +267,7 @@ async function showAISentimentAnalysis(message) {
     return
   }
 
-  sentimentContent.innerHTML = "Analizando... 🔄"
+  sentimentContent.innerHTML = "Analizando con IA... 🔄"
   sentimentResult.classList.remove('hidden')
 
   try {
@@ -278,14 +278,22 @@ async function showAISentimentAnalysis(message) {
     if(result.label.includes('Positivo')) color = 'bg-green-50 text-green-800 border-green-300'
     if(result.label.includes('Negativo')) color = 'bg-red-50 text-red-800 border-red-300'
 
+    // Icono del método usado
+    const methodIcon = result.method === 'TensorFlow.js' ? '🧠' : '🎯'
+    const confidenceText = result.confidence ? `Confianza: ${result.confidence}` : ''
+
     sentimentResult.className = `mt-6 p-4 rounded-lg border-2 ${color} text-center`
     sentimentContent.innerHTML = `
       <div class="text-3xl mb-3">${result.label.split(' ')[1] || '🤖'}</div>
       <p class="font-bold text-lg">${result.label}</p>
+      <div class="mt-2 text-sm opacity-75">
+        ${methodIcon} ${result.method || 'Sistema IA'} ${confidenceText ? '• ' + confidenceText : ''}
+      </div>
+      <div class="text-xs mt-1 opacity-50">Score: ${(result.score * 100).toFixed(1)}%</div>
     `
   } catch (error) {
     console.error('❌ Error en análisis:', error)
-    sentimentContent.innerHTML = "Error en el análisis"
+    sentimentContent.innerHTML = "Error en el análisis 🤖"
   }
 }
 
